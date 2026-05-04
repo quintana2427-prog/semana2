@@ -1,0 +1,9 @@
+Comandos utilizados en la actividad:
+
+mkdir semana2
+cd semana2
+dir
+type nul > preguntas-semana2.txt
+type nul > comandos-terminal.txt
+type nul > reflexion-semana2.txt
+dir

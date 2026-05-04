@@ -1,0 +1,5 @@
+Es importante que un desarrollador sepa usar la terminal porque le permite manejar archivos y carpetas de forma más rápida. Aunque al inicio puede ser un poco difícil, poco a poco se vuelve más fácil de entender. Con la terminal se pueden crear carpetas, archivos y organizar mejor un proyecto.
+
+También es útil porque muchos programas y herramientas de programación se usan desde la terminal. Esto ayuda a trabajar de manera más ordenada y eficiente. Además, no siempre se depende del mouse, lo que puede ahorrar tiempo.
+
+Aprender a usar la terminal es importante porque hace que el trabajo sea más profesional. En conclusión, es una habilidad básica que todo desarrollador debería aprender desde el inicio.
